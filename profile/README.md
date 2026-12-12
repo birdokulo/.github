@@ -11,9 +11,6 @@
 <!-- OPEN: two or three sentences – what it is and for whom. -->
 **birdokulo** is free software – everything included, no telemetry.
 
-> birdokulo is at its beginning: there is nothing to install yet. Start with the
-> [specification](https://github.com/birdokulo/birdokulo/blob/main/docs/spec.md) (draft).
-
 ### Same rules as falkOSS
 
 - **Free licences** – AGPL-3.0-or-later; contributions with a DCO sign-off, no CLA.
@@ -30,8 +27,6 @@ birdokulo – a bird's eye
 ```
 
 *birdokulo* is Esperanto: *birdo* (bird) and *okulo* (eye) – a bird's eye, the view from above that sees every street and every house. Say *bir-do-KU-lo*. On the command line it is `birdokulo`, with `birdo` – Esperanto for bird – as a short alias.
-
-> **OPEN:** the compound *birdokulo* is not yet confirmed by a dictionary (PIV) or a speaker of Esperanto. Do not publish this section until it is.
 
 ### Repositories
 
