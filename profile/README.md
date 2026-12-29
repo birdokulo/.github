@@ -8,8 +8,8 @@
 <p align="center"><b>Free, self-hosted geocoding – official address data and OpenStreetMap, in Rust.</b><br>
 <sub>a <a href="https://falkoss.org">falkOSS</a> project</sub></p>
 
-<!-- OPEN: two or three sentences – what it is and for whom. -->
-**birdokulo** is free software – everything included, no telemetry.
+**birdokulo** finds addresses on your own server, from the states' official house coordinates and OpenStreetMap – for anyone
+who needs geocoding without sending every address to a third party. It draws its own map, too. It is free software – everything included, no telemetry.
 
 ### Same rules as falkOSS
 
