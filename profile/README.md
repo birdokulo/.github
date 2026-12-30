@@ -34,6 +34,7 @@ birdokulo – a bird's eye
 |---|---|
 | [birdokulo](https://github.com/birdokulo/birdokulo) | the software and its documentation ([birdokulo.dev](https://birdokulo.dev)) |
 | [brand](https://github.com/birdokulo/brand) | the brand kit – logo, colours, icons |
+| [whitepaper](https://github.com/birdokulo/whitepaper) | why birdokulo exists and what it wants to become |
 | [website](https://github.com/birdokulo/website) | the landing page |
 
 <sub>birdokulo is free software and a project of <a href="https://falkoss.org">falkOSS</a> – falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G., from Falkensee.</sub>
